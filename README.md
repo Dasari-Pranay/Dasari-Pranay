@@ -1,80 +1,115 @@
 # 👋 Hi, I'm Pranay Dasari
 
-### 💻 Computer Science Engineering Student | Full-Stack Developer | Generative AI & Agentic AI Enthusiast
+### 🚀 Final-Year B.Tech CSE Student | Generative AI | Agentic AI | Full-Stack Developer
 
-I'm a **B.Tech Computer Science Engineering student** focused on building **AI-powered and full-stack applications** that solve practical problems.
+I am a Computer Science Engineering student passionate about building **Generative AI, Agentic AI, RAG systems, Machine Learning solutions, and scalable full-stack applications**.
 
-My primary interests are **Generative AI, Agentic AI, RAG systems, Machine Learning, Full-Stack Development, and Software Engineering**.
-
-I enjoy taking an idea from **concept → architecture → implementation → deployment** and continuously improving my problem-solving and system-design skills.
+I enjoy turning ideas into practical software products with a focus on **AI engineering, backend development, problem solving, and real-world applications**.
 
 ---
 
-## 🎯 What I Do
+## 👨‍💻 About Me
 
-* 🤖 Build **Generative AI & Agentic AI applications**
-* 🧠 Develop **RAG and evidence-aware LLM systems**
-* 🌐 Build **full-stack web applications**
-* 🔐 Explore **secure and scalable software architectures**
-* 📊 Apply **Machine Learning to real-world problems**
-* 🧩 Practice **Data Structures & Algorithms**
-* 🚀 Learn and experiment with emerging technologies
+* 🎓 Final-year **B.Tech Computer Science & Engineering** student
+* 🤖 Working with **Generative AI, Agentic AI, RAG and LLM applications**
+* 💻 Interested in **Full-Stack Development, Backend Engineering and System Design**
+* 🧠 Practicing **DSA, Core Java, Python and SQL**
+* 🔬 Interested in **AI reliability, evidence verification and intelligent retrieval**
+* 🏆 Best Paper Presentation Award
+* 🏅 Best Paper – NCIET-26
+* 🧪 IDEAL Lab Student Ambassador
+* 👥 Team Lead in college projects
+* 🌱 Continuously learning emerging technologies
 
 ---
 
-## 🛠️ Technical Skills
+## 🤝 Collaboration
 
-### 💻 Programming Languages
+I am interested in collaborating on:
 
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge\&logo=c\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge\&logo=python\&logoColor=white)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge\&logo=openjdk\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge\&logo=javascript\&logoColor=%23F7DF1E)
+* Generative AI
+* Agentic AI
+* RAG applications
+* Machine Learning
+* Full-Stack Development
+* AI-powered SaaS applications
+* Backend systems
+* Innovative software projects
+
+---
+
+## 💡 Ask Me About
+
+`Java` `Python` `C` `JavaScript` `React` `Node.js` `Flask` `FastAPI` `Generative AI` `Agentic AI` `RAG` `Machine Learning` `DSA` `REST APIs` `MongoDB` `MySQL` `PostgreSQL`
+
+---
+
+# 🛠️ Tech Stack
+
+### 💻 Programming
+
+<p>
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+</p>
 
 ### 🌐 Full-Stack Development
 
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge\&logo=react\&logoColor=%2361DAFB)
-![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge\&logo=node.js\&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-%23000000.svg?style=for-the-badge\&logo=express\&logoColor=white)
-![Next JS](https://img.shields.io/badge/Next.js-black?style=for-the-badge\&logo=next.js\&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-%23646CFF.svg?style=for-the-badge\&logo=vite\&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-%2338B2AC.svg?style=for-the-badge\&logo=tailwind-css\&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-%23000.svg?style=for-the-badge\&logo=flask\&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-%23009688.svg?style=for-the-badge\&logo=fastapi\&logoColor=white)
+<p>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
+</p>
 
 ### 🤖 AI / Machine Learning
 
-![Generative AI](https://img.shields.io/badge/Generative_AI-%238A2BE2.svg?style=for-the-badge)
-![Agentic AI](https://img.shields.io/badge/Agentic_AI-%230078D4.svg?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-%23FF6F00.svg?style=for-the-badge)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-%23F7931E.svg?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-%231C3C3C.svg?style=for-the-badge)
-![LangGraph](https://img.shields.io/badge/LangGraph-%23000000.svg?style=for-the-badge)
-![Hugging Face](https://img.shields.io/badge/HuggingFace-%23FFD21E.svg?style=for-the-badge\&logo=huggingface\&logoColor=black)
-![Scikit Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge\&logo=scikit-learn\&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge\&logo=TensorFlow\&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge\&logo=pandas\&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-%23013243.svg?style=for-the-badge\&logo=numpy\&logoColor=white)
+<p>
+<img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Agentic_AI-6A5ACD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenRouter-412991?style=for-the-badge"/>
+</p>
 
-### 🗄️ Databases & Infrastructure
+### 🗄️ Databases & AI Storage
 
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge\&logo=mongodb\&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge\&logo=mysql\&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23336791.svg?style=for-the-badge\&logo=postgresql\&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-%23DC382D.svg?style=for-the-badge\&logo=redis\&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-%23DC244C.svg?style=for-the-badge)
-![Neo4j](https://img.shields.io/badge/Neo4j-%234581C3.svg?style=for-the-badge\&logo=neo4j\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge\&logo=docker\&logoColor=white)
+<p>
+<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/ChromaDB-FF6B35?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
+</p>
 
-### ☁️ Cloud & Developer Tools
+### ☁️ Cloud & Tools
 
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge\&logo=amazon-aws\&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge\&logo=google-cloud\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-%232671E5.svg?style=for-the-badge\&logo=githubactions\&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-%232EAD33?style=for-the-badge\&logo=playwright\&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-%2343B02A?style=for-the-badge\&logo=selenium\&logoColor=white)
+<p>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+</p>
 
 ---
 
@@ -82,47 +117,52 @@ I enjoy taking an idea from **concept → architecture → implementation → de
 
 ## 🧠 EvidenceIQ.AI
 
-### Conflict-Aware RAG for Reliable LLM Answers
+### Conflict-Aware Retrieval-Augmented Generation for Reliable LLM Answers
 
-An advanced **Generative AI / Agentic AI system** designed to improve the reliability of LLM-generated responses by combining retrieval, evidence analysis, conflict detection, claim verification, and self-correction.
+An advanced **Generative AI and Agentic AI** system designed to improve the reliability of LLM-generated answers by retrieving, evaluating, scoring and verifying evidence before generating the final response.
 
-**Key Highlights:**
+### Key Features
 
-* 🔎 Hybrid vector + keyword retrieval
-* 📚 Evidence relevance and reliability analysis
-* ⚔️ Conflict detection between retrieved sources
-* ✅ Claim-level verification
-* 🔄 Adaptive re-retrieval and self-correction
-* 🔗 Source citations and confidence information
-* 📄 Multimodal document processing
+* Hybrid Vector + BM25 Retrieval
+* Query Analysis & Adaptive Retrieval
+* Multimodal Document Processing
+* Evidence Relevance & Reliability Analysis
+* Conflict Detection
+* Evidence Reliability Scoring
+* Claim-Level Evidence Verification
+* Self-Correction & Re-Retrieval
+* Source Citations & Confidence
+* Scalable AI Retrieval Architecture
 
-**Tech Stack:**
+### Technologies
+
 `React` `Vite` `Tailwind CSS` `Python` `FastAPI` `LangChain` `LangGraph` `PostgreSQL` `Qdrant` `Neo4j` `Redis` `OpenRouter` `Hugging Face`
 
 ---
 
-## 🤖 InterviewIQ.AI
+## 🎯 InterviewIQ.AI
 
-### AI-Powered Mock Interview Platform
+AI-powered interview preparation platform that generates interview questions and evaluates user responses.
 
-A full-stack AI interview platform designed to simulate real interview environments and provide automated performance feedback.
+### Key Features
 
-**Key Highlights:**
+* AI-generated interview questions
+* Easy / Medium / Hard difficulty levels
+* Voice & video interview interaction
+* AI response evaluation
+* Confidence, Communication & Correctness scoring
+* Google OAuth authentication
+* JWT authentication with HttpOnly cookies
+* Razorpay payment integration
+* Credit-based interview system
 
-* 🎯 AI-generated interview questions
-* 📈 Difficulty-based interview generation
-* 🎙️ Voice interaction
-* 🎥 Video interview support
-* 🧠 AI-based performance evaluation
-* 📊 Confidence, communication & correctness analysis
-* 🔐 Google OAuth + JWT authentication
-* 💳 Payment integration
+### Technologies
 
-**Tech Stack:**
-`React` `Node.js` `Express` `MongoDB` `OpenRouter` `JWT` `Google OAuth` `Razorpay`
+`React` `Vite` `Node.js` `Express.js` `MongoDB` `OpenRouter` `Google OAuth` `JWT` `Razorpay` `Web Speech API`
 
-🔗 **[Live Application](https://miniproject-client-f5zl.onrender.com)**
-🔗 **[GitHub Repository](https://github.com/Dasari-Pranay/MiniProject)**
+**Live:** https://miniproject-client-f5zl.onrender.com
+
+**Repository:** https://github.com/Dasari-Pranay/MiniProject
 
 ---
 
@@ -130,183 +170,269 @@ A full-stack AI interview platform designed to simulate real interview environme
 
 ### Zero-Trust Identity & Access Platform
 
-A security-focused platform combining **Zero-Trust principles, Machine Learning, and blockchain-based audit logging**.
+A security-focused full-stack application for detecting suspicious access attempts and applying intelligent access decisions.
 
-**Key Highlights:**
+### Key Features
 
-* 🔐 Identity & Access Management
-* 🧠 ML-based suspicious access detection
-* 🛂 ALLOW / MFA / BLOCK access decisions
-* ⛓️ Blockchain-backed audit logs
-* 🏗️ Full-stack security architecture
+* Zero-Trust access control
+* ML-based suspicious access detection
+* ALLOW / MFA / BLOCK decisions
+* Blockchain-based audit logs
+* Security monitoring
+* Access analysis
 
-**Tech Stack:**
-`MERN` `Machine Learning` `MongoDB` `Hardhat` `Solidity`
+### Technologies
+
+`MERN` `Machine Learning` `MongoDB` `Hardhat` `Solidity` `Blockchain`
 
 ---
 
 ## 🛒 Compario
 
-### AI-Assisted Price Comparison Platform
+A product discovery and price comparison platform for comparing products across multiple e-commerce platforms.
 
-A price comparison platform designed to compare products across multiple e-commerce platforms.
+### Key Features
 
-**Key Highlights:**
+* Product search
+* Price comparison
+* Multi-platform product discovery
+* Computer Vision
+* Web scraping
+* Product data processing
 
-* 🔍 Product discovery
-* 💰 Price comparison
-* 🤖 AI-assisted product analysis
-* 🖼️ Computer vision integration
-* 🌐 Web scraping
+### Technologies
 
-**Tech Stack:**
-`React` `Vite` `Python` `MongoDB` `Computer Vision`
+`React` `Vite` `Python` `MongoDB` `Computer Vision` `Web Scraping`
 
 ---
 
-## 📄 Intelligent PDF Question Answering
+## 📄 Intelligent PDF Question Answering System
 
-### Retrieval-Augmented Generation for Documents
+A RAG-based application that allows users to ask questions from uploaded PDF documents.
 
-A RAG-based application that allows users to upload PDF documents and ask questions using semantic retrieval and LLM-based answer generation.
+### Pipeline
 
-**Pipeline:**
+```text
+PDF
+ ↓
+Document Processing
+ ↓
+Chunking
+ ↓
+Embeddings
+ ↓
+Semantic Search
+ ↓
+Relevant Context
+ ↓
+LLM
+ ↓
+Answer
+```
 
-`PDF → Chunking → Embeddings → Vector Search → Context Retrieval → LLM → Answer`
+### Technologies
 
-**Tech Stack:**
-`Python` `Flask` `ChromaDB` `Sentence Transformers` `OpenRouter`
+`Python` `Flask` `RAG` `ChromaDB` `Sentence Transformers` `OpenRouter`
 
 ---
 
 # 💼 Internship Experience
 
-### 🏢 Infosys Springboard
+### Infosys Springboard — Python Full Stack / Python Tech Stack Intern
 
-**Python Full Stack Developer Intern**
-2025
+**Sep 2025 – Nov 2025 | Remote | 10 Weeks**
 
-Worked on full-stack application development using Python-based technologies and modern web development practices.
+* Worked with Python full-stack development
+* Developed practical software components
+* Worked with backend and database technologies
+* Applied software development practices
 
-### 🏢 Eduskills
+### Eduskills — Python Full Stack Developer Intern
 
-**Python Full Stack Developer Intern**
-2026
+**Jan 2026 – Mar 2026 | Remote | 8 Weeks**
 
-Developed practical full-stack development skills through project-based learning and implementation.
+* Worked on Python full-stack development
+* Built application components using web technologies
+* Practiced backend, database and API development
 
-### 🤖 IBM × Eduskills × AICTE
+### IBM / Eduskills / AICTE — AI & Machine Learning Intern
 
-**AI & Machine Learning Intern**
-2025
+**Jun 2025 – Jul 2025 | Remote | 6 Weeks**
 
-Worked with machine learning concepts and practical AI applications.
+* Worked with Artificial Intelligence and Machine Learning concepts
+* Explored ML workflows and AI applications
+* Applied AI/ML concepts through practical activities
 
-### ✨ Google × Eduskills × AICTE
+### Google / Eduskills / AICTE — Generative AI Virtual Intern
 
-**Generative AI Virtual Intern**
-2025
+**Apr 2025 – Jun 2025 | Remote | 10 Weeks**
 
-Explored Generative AI concepts and applications through hands-on projects.
+* Explored Generative AI concepts
+* Worked with modern AI technologies
+* Studied practical applications of Generative AI
 
-### 🚀 Agnirva Space Research
+### Agnirva Space Research — Space Research & Technology Intern
 
-**Intern**
-2025
+**Jan 2025 – Mar 2025 | Remote**
 
-Worked in a technology-focused internship environment involving research and practical problem solving.
+* Explored space research and emerging technologies
+* Gained exposure to technology-oriented research
+
+### Google Cloud — Cloud Technology Internship
+
+* Completed cloud and technology-oriented training
+* Gained exposure to cloud computing concepts and services
 
 ---
 
 # 🏆 Achievements
 
-🏅 **Best Paper Presentation Award — NCIET-26**
+* 🏅 **Best Paper Presentation Award** — CSE Department
+* 📄 **Best Paper – NCIET-26**, 6th Students National Conference on Innovations in Engineering and Technology
+* 🧪 **IDEAL Lab Student Ambassador**
+* 👥 **Team Lead** in college projects
 
-Presented research on:
+### Research Paper
 
-> *A Systematic Multidomain Analysis of Missing Data Imputations and Its Effect on Classification Accuracy, Model Stability, and Fairness*
-
-🔬 **IDEAL Lab Student Ambassador**
-
-🎓 **B.Tech Computer Science Engineering**
-
----
-
-# 📚 Core Computer Science
-
-* Data Structures & Algorithms
-* Object-Oriented Programming
-* Database Management Systems
-* Operating Systems
-* Computer Networks
-* Software Engineering
-* REST API Development
-* Authentication & Authorization
-* MVC Architecture
-* System Design
+**A Systematic Multidomain Analysis of Missing Data Imputations and Its Effect on Classification Accuracy, Model Stability, and Fairness**
 
 ---
 
-# 📈 Currently Improving
+# 🧠 Core Computer Science
 
-```text
-Data Structures & Algorithms
-        ↓
-System Design
-        ↓
-Generative AI
-        ↓
-RAG Architectures
-        ↓
-Agentic AI
-        ↓
-Scalable AI Applications
-```
+`Data Structures & Algorithms`
+`Object-Oriented Programming`
+`Database Management Systems`
+`Operating Systems`
+`Computer Networks`
+`Software Engineering`
+`REST APIs`
+`MVC Architecture`
+`Authentication & Authorization`
+`System Design`
+
+---
+
+# 📚 DSA Practice
+
+Currently strengthening:
+
+`Arrays` `HashMap` `Strings` `Two Pointers` `Stack` `Queue` `Recursion` `Dynamic Programming`
+
+---
+
+# 🎓 Education
+
+### Kamala Institute of Technology & Science (KITS)
+
+**B.Tech – Computer Science & Engineering**
+
+**Expected Graduation:** 2027
+**CGPA:** 8.67 / 10
+
+### Sree Sai Junior College, Hanamkonda
+
+**Intermediate – 2023**
+
+**Score:** 842 / 1000 | **Grade:** A
+
+### Telangana State Model School, Somaram
+
+**SSC – 2021**
+
+**CGPA:** 10 / 10
+
+---
+
+# 📜 Certifications & Training
+
+* **Python Full Stack Development** — Infosys Springboard
+* **Python Full Stack Developer** — Eduskills
+* **Artificial Intelligence & Machine Learning** — IBM / Eduskills / AICTE
+* **Generative AI** — Google / Eduskills / AICTE
+* **Cloud & Technology Training** — Google Cloud
+* **Space Research & Technology** — Agnirva Space Research
+
+---
+
+# 🎯 Professional Interests
+
+`Generative AI` `Agentic AI` `Artificial Intelligence` `Machine Learning` `RAG` `LLM Applications` `Full-Stack Development` `Backend Engineering` `Cloud Computing` `DSA` `Core Java` `Python` `SQL` `System Design`
 
 ---
 
 # 📊 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=Dasari-Pranay\&theme=dark\&hide_border=false\&include_all_commits=false\&count_private=false)<br/>
-
-![](https://nirzak-streak-stats.vercel.app/?user=Dasari-Pranay\&theme=dark\&hide_border=false)<br/>
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Dasari-Pranay\&theme=dark\&hide_border=false\&include_all_commits=false\&count_private=false\&layout=compact)
-
----
-
-### ✍️ Random Dev Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal\&theme=radical)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Dasari-Pranay&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Dasari-Pranay&theme=tokyonight&hide_border=true" height="180"/>
+</p>
 
 ---
 
-### 🔝 Top Contributed Repo
+# 💻 Most Used Languages
 
-![](https://github-contributor-stats.vercel.app/api?username=Dasari-Pranay\&limit=5\&theme=dark\&combine_all_yearly_contributions=true)
-
----
-
-# 🌐 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/Pranay%20Dasari)
-
-[![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/Dasari-Pranay)
-
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge\&logo=Instagram\&logoColor=white)](https://instagram.com/dasari_pranay_netha)
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:dasaripranaynetha@gmail.com)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dasari-Pranay&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+</p>
 
 ---
 
-### 👀 Profile Views
+# 🤝 Connect With Me
 
-[![](https://visitcount.itsvg.in/api?id=Dasari-Pranay\&icon=0\&color=0)](https://visitcount.itsvg.in)
+<p align="center">
+
+<a href="https://linkedin.com/in/pranay-dasari-027145352">
+<img src="https://img.shields.io/badge/LinkedIn-Pranay%20Dasari-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:dasaripranaynetha@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Dasari-Pranay">
+<img src="https://img.shields.io/badge/GitHub-Dasari--Pranay-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://instagram.com/dasari_pranay_netha">
+<img src="https://img.shields.io/badge/Instagram-dasari__pranay__netha-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+</p>
+
+---
+
+# 👀 Profile Views
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Dasari-Pranay&label=Profile%20Views&style=for-the-badge" alt="Profile Views"/>
+</p>
+---
+
+# ⚡ Fun Fact
+
+> I enjoy transforming ideas into real-world applications using **AI, software engineering and full-stack technologies.**
+
+---
+
+## 🚀 Let's Build Something Innovative
+
+<p align="center">
+
+**Generative AI • Agentic AI • RAG • Full-Stack • Machine Learning • DSA**
+
+</p>
+
+<p align="center">
+
+⭐ Explore my repositories and feel free to connect with me!
+
+</p>
 
 ---
 
 <p align="center">
-  <b>💻 Building Full-Stack Systems • 🤖 Exploring AI • 🚀 Solving Real-World Problems</b>
-</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**© Dasari Pranay | Computer Science & Engineering**
+
+</p>
