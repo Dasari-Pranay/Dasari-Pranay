@@ -289,7 +289,7 @@ Answer
 
 * 🏅 **Best Paper Presentation Award** — CSE Department
 * 📄 **Best Paper – NCIET-26**, 6th Students National Conference on Innovations in Engineering and Technology
-* 🧪 **IDEAL Lab Student Ambassador**
+* 🧪 **AICTE IDEA Lab Student Ambassador**
 * 👥 **Team Lead** in college projects
 
 ### Research Paper
